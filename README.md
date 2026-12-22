@@ -40,7 +40,7 @@ I build cross-platform mobile apps with Flutter and Dart, from the first screen 
 | :-- | :-- | :-- |
 | [**Pulse**](https://github.com/alaamorsi/napd) | Medical chat app where patients can message doctors anonymously, with guest sign-in and doctor ratings | Bloc/Cubit, MVVM, Firebase Auth, Firestore, Cloud Messaging, Hive |
 | [**EduManage**](https://github.com/alaamorsi/EduManage) | Teacher's assistant for students, schedules, notes, and storing and printing files | Bloc/Cubit, Firebase, Shared Preferences |
-| [**Fitness Tracker**](https://github.com/alaamorsi/CodeAlpha_Fitness_Tracker_App) | Workout plans with progress charts, built during my CodeAlpha internship | Bloc/Cubit, Firebase Auth, Firestore, REST API |
+| [**Fitness Tracker**](https://github.com/alaamorsi/CodeAlpha_Fitness_Tracker_App) | Guided workouts with saved activity totals, built during my CodeAlpha internship | Bloc/Cubit, Firebase Auth, Firestore, REST API |
 | [**Flashcard Quiz**](https://github.com/alaamorsi/CodeAlpha_flashcard_quiz_app) | Flashcard app for self-testing, with cards saved on the device | Bloc/Cubit, Hive |
 | [**Random Quotes**](https://github.com/alaamorsi/CodeAlpha_random_quote_generator_app) | Quotes to save and share, with connectivity checks and offline support | Bloc/Cubit, Dio, Hive |
 | **Board System** (private) | Inventory, orders and sales analytics for mobile and desktop, in English and Arabic | Bloc/Cubit, Hive, responsive layouts |

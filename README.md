@@ -1,8 +1,8 @@
 # Alaa Morsy Fathy
 
-### Flutter Developer · Cairo, Egypt
+### Mobile & Frontend Developer · Cairo, Egypt
 
-I build cross-platform mobile apps with Flutter and Dart, from the first screen to the store release. I have worked on two apps that are live on both Google Play and the App Store, and I currently work at **Maat** on a booking and rental app.
+I build mobile and web apps with React Native, React, TypeScript and Flutter, from the first screen to the store release. I have worked on two apps that are live on both Google Play and the App Store, and I currently work at **Maat** on Maat Stays, a booking and rental platform.
 
 [![Email](https://img.shields.io/badge/Email-alaamorsi20022020%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:alaamorsi20022020@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alaa--morsy--fathy-0A66C2)](https://www.linkedin.com/in/alaa-morsy-fathy)
@@ -12,8 +12,10 @@ I build cross-platform mobile apps with Flutter and Dart, from the first screen 
 
 ### Maat Stays: booking and rentals
 
-*Flutter Developer at Maat · August 2025 – Present*
+*Mobile & Frontend Developer at Maat · August 2025 – Present*
 
+- Build features in one Nx and pnpm monorepo that holds the React 19 web apps (Vite Module Federation) and the React Native (Expo Router) mobile app, in TypeScript
+- Integrated Stripe and Paymob payments, Agora audio and video, Didit identity verification and Google Maps
 - Led the real-time chat: typing indicators, online presence, file attachments and push notifications, using WebSocket and Firebase Cloud Messaging
 - Developed the property listing and booking workflows, and redesigned the onboarding experience
 - Work in an Agile team with designers, backend developers and QA, including code reviews and production fixes
@@ -49,11 +51,12 @@ I build cross-platform mobile apps with Flutter and Dart, from the first screen 
 
 | Area | What I use |
 | :-- | :-- |
-| **Mobile** | Flutter, Dart, Android and iOS releases |
+| **Mobile** | React Native, Expo Router, Flutter, Dart, Android and iOS releases |
+| **Web** | React 19, TypeScript, Vite, Module Federation, Nx and pnpm monorepos |
 | **State management** | BLoC, Cubit, GetX |
 | **Architecture** | Clean Architecture, MVVM, SOLID |
 | **Backend and APIs** | REST APIs, Dio, WebSocket, Firebase (Auth, Firestore, Cloud Messaging) |
-| **Local storage** | Hive, Shared Preferences |
+| **Local storage** | MMKV, Hive, Shared Preferences |
 | **App features** | Push notifications, Google Maps, NFC, QR codes, payment integration |
 | **Tools and workflow** | Git, Postman, Android Studio, VS Code, Agile/Scrum, Cursor, OpenAI Codex, MCP |
 
